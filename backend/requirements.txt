@@ -1,0 +1,26 @@
+# Minet Fraud Detection — backend (FastAPI + reused ML/DB code)
+
+# API layer
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+PyJWT>=2.8
+python-dotenv>=1.0
+email-validator>=2.0        # pydantic EmailStr
+
+# ML / scoring
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+torch>=2.0                  # autoencoder inference
+openpyxl>=3.1               # .xlsx uploads
+plotly>=5.18               # imported by categorization module
+matplotlib>=3.7
+
+# Database
+SQLAlchemy>=2.0
+PyMySQL>=1.1                # mysql+pymysql driver
+passlib[bcrypt]>=1.7
+bcrypt>=4.0
+cryptography>=42.0         # Fernet field encryption

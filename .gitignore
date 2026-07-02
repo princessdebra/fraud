@@ -1,0 +1,44 @@
+# --- Secrets (NEVER commit) ---
+db.env
+*.env
+.env
+.env.*.local
+.streamlit/secrets.toml
+**/secrets.toml
+*FERNET*
+*.key
+
+# --- Data / PII (real claims must not be published) ---
+*.csv
+*.xlsx
+*.parquet
+
+# --- Databases & sessions ---
+*.db
+*.sqlite
+*.sqlite3
+.streamlit_sessions/
+*.log
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.ipynb_checkpoints/
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+
+# Allow example templates through the ignores above
+!*.env.example
+!.env.example
